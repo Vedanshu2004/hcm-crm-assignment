@@ -1,0 +1,14 @@
+# backend
+backend/venv/
+backend/.env
+backend/__pycache__/
+backend/app/__pycache__/
+backend/app/**/__pycache__/
+backend/*.db
+
+# frontend
+frontend/node_modules/
+frontend/build/
+
+# misc
+.DS_Store
